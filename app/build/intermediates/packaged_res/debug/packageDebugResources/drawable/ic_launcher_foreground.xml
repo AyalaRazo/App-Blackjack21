@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Carta blanca de fondo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,22 L84,22 Q88,22 88,26 L88,82 Q88,86 84,86 L24,86 Q20,86 20,82 L20,26 Q20,22 24,22 Z" />
+
+    <!-- Símbolo de pica (spade) centrado -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M54,30 C54,30 36,43 36,55 C36,61 40,64.5 45.5,62.5 C43.5,67 40.5,70.5 36.5,72.5 L71.5,72.5 C67.5,70.5 64.5,67 62.5,62.5 C68,64.5 72,61 72,55 C72,43 54,30 54,30 Z" />
+
+    <!-- Número "2" en esquina superior izquierda -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M26,28 Q26,26 28,26 L32,26 Q34,26 34,28 L34,30 Q34,32 32,33 L28,36 L34,36 L34,38 L26,38 L26,36 L32,33 Q33,32 33,31 L33,29 Q33,28 32,28 L28,28 Q27,28 27,29 L27,30 L26,30 Z" />
+
+    <!-- Número "1" en esquina inferior derecha (invertido) -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M76,78 L76,70 L75,71 L74,70 L76,68 L78,68 L78,78 Z" />
+
+</vector>
